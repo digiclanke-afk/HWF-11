@@ -59,7 +59,7 @@ h1, h2, h3, h4, h5 { margin: 0; line-height: 1.2; }
 .grain::before { content: ""; position: absolute; inset: 0; background: url(/images/Grain-Bg.png) repeat; opacity: .2; pointer-events: none; z-index: 0; }
 .grain > * { position: relative; z-index: 1; }
 .watermark { position: relative; overflow: hidden; }
-.watermark::after { content: ""; position: absolute; left: 0; bottom: 0; width: 345px; height: 171px; background: url(/images/symbol_HWF-2.png) no-repeat left bottom / contain; opacity: .2; pointer-events: none; z-index: 0; }
+.watermark::after { content: ""; position: absolute; left: 0; bottom: 0; width: 345px; height: 171px; background: url(/images/symbol_HWF-2.png) no-repeat left bottom / contain; opacity: 1; pointer-events: none; z-index: 0; }
 .watermark > * { position: relative; z-index: 1; }
 
 /* Hero slideshow (home) */
