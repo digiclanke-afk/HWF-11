@@ -1,0 +1,11 @@
+// Cloudflare settings for the Health and Water Foundation website.
+// "npm run build" creates the site in ./dist, and Cloudflare serves those files.
+{
+  "name": "hwf-official-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
